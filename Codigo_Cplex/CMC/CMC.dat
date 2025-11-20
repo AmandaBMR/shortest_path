@@ -1,0 +1,15 @@
+/*********************************************
+ * OPL 22.1.1.0 Data
+ * Author: amand
+ * Creation Date: 22/10/2024 at 15:39:24
+ *********************************************/
+ 
+SheetConnection sheet("C:\\Users\\amand\\Desktop\\CMC\\CMC_Metro_Lisboa.xlsx");
+
+//importar datos 
+rede from SheetRead (sheet,"rede");
+o from SheetRead (sheet,"Origem");
+d from SheetRead (sheet,"Destino");
+
+//exportar solucao 
+x to SheetWrite (sheet,"Solucao");
